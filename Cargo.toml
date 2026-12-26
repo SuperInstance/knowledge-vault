@@ -5,7 +5,7 @@
 name = "knowledge-vault"
 version = "0.1.0"
 edition = "2021"
-license = "MIT OR Apache-2.0"
+license = "MIT"
 repository = "https://github.com/SuperInstance/knowledge-vault"
 authors = ["SuperInstance Contributors"]
 description = "Vector database with semantic search for RAG applications - embeddings, chunking, and retrieval"
